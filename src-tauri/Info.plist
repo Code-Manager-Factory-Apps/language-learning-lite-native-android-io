@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+ <key>NSMicrophoneUsageDescription</key><string>Little Phrasebook uses the microphone only when you choose to record a pronunciation practice take.</string>
+ <key>NSSpeechRecognitionUsageDescription</key><string>Little Phrasebook uses on-device speech recognition, when available, to compare a practice take with the selected phrase.</string>
+ <key>NSLocalNetworkUsageDescription</key><string>Little Phrasebook uses the local network only when you choose to pair directly with a nearby device to share a phrase pack.</string>
+ <key>NSBonjourServices</key><array><string>_littlephrasebook._tcp</string></array>
+</dict></plist>
