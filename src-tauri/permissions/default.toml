@@ -1,0 +1,9 @@
+[[permission]]
+identifier = "allow-load-state"
+description = "Allows the app to read its own bounded progress record."
+commands.allow = ["load_state"]
+
+[[permission]]
+identifier = "allow-save-state"
+description = "Allows the app to write its own bounded progress record."
+commands.allow = ["save_state"]

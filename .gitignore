@@ -1,7 +1,10 @@
 .lanes/
 node_modules/
+dist/
 target/
 .DS_Store
 __pycache__/
 .dart_tool/
 build/
+*.tsbuildinfo
+/src-tauri/gen/
