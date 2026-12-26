@@ -1,0 +1,2 @@
+export { BrowserPairing } from "./browser";
+
