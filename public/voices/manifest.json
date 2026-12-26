@@ -1,0 +1,869 @@
+{
+  "version": 1,
+  "readings": [
+    {
+      "id": "voice-es-ES-greetings-01",
+      "phraseId": "es-ES-greetings-01",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-greetings-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Hola, ¿qué tal?"
+    },
+    {
+      "id": "voice-es-ES-greetings-02",
+      "phraseId": "es-ES-greetings-02",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-greetings-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Me llamo…"
+    },
+    {
+      "id": "voice-es-ES-greetings-03",
+      "phraseId": "es-ES-greetings-03",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-greetings-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Mucho gusto."
+    },
+    {
+      "id": "voice-es-ES-greetings-04",
+      "phraseId": "es-ES-greetings-04",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-greetings-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Habla inglés?"
+    },
+    {
+      "id": "voice-es-ES-greetings-05",
+      "phraseId": "es-ES-greetings-05",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-greetings-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "No entiendo todavía."
+    },
+    {
+      "id": "voice-es-ES-greetings-06",
+      "phraseId": "es-ES-greetings-06",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-greetings-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Hasta luego."
+    },
+    {
+      "id": "voice-es-ES-cafe-01",
+      "phraseId": "es-ES-cafe-01",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-cafe-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Un café con leche, por favor."
+    },
+    {
+      "id": "voice-es-ES-cafe-02",
+      "phraseId": "es-ES-cafe-02",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-cafe-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Quisiera un café, por favor."
+    },
+    {
+      "id": "voice-es-ES-cafe-03",
+      "phraseId": "es-ES-cafe-03",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-cafe-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Tiene leche de avena?"
+    },
+    {
+      "id": "voice-es-ES-cafe-04",
+      "phraseId": "es-ES-cafe-04",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-cafe-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Para llevar, por favor."
+    },
+    {
+      "id": "voice-es-ES-cafe-05",
+      "phraseId": "es-ES-cafe-05",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-cafe-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Me trae la cuenta?"
+    },
+    {
+      "id": "voice-es-ES-cafe-06",
+      "phraseId": "es-ES-cafe-06",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-cafe-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Está muy rico, gracias."
+    },
+    {
+      "id": "voice-es-ES-directions-01",
+      "phraseId": "es-ES-directions-01",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-directions-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Dónde está el centro?"
+    },
+    {
+      "id": "voice-es-ES-directions-02",
+      "phraseId": "es-ES-directions-02",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-directions-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Voy bien para la estación?"
+    },
+    {
+      "id": "voice-es-ES-directions-03",
+      "phraseId": "es-ES-directions-03",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-directions-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Siga todo recto, por favor."
+    },
+    {
+      "id": "voice-es-ES-directions-04",
+      "phraseId": "es-ES-directions-04",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-directions-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Está cerca de aquí?"
+    },
+    {
+      "id": "voice-es-ES-directions-05",
+      "phraseId": "es-ES-directions-05",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-directions-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Puede señalarlo en el mapa?"
+    },
+    {
+      "id": "voice-es-ES-directions-06",
+      "phraseId": "es-ES-directions-06",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-directions-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Gracias por indicarme."
+    },
+    {
+      "id": "voice-es-ES-transport-01",
+      "phraseId": "es-ES-transport-01",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-transport-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Un billete a Toledo, por favor."
+    },
+    {
+      "id": "voice-es-ES-transport-02",
+      "phraseId": "es-ES-transport-02",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-transport-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿A qué hora sale el tren?"
+    },
+    {
+      "id": "voice-es-ES-transport-03",
+      "phraseId": "es-ES-transport-03",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-transport-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Este autobús va al museo?"
+    },
+    {
+      "id": "voice-es-ES-transport-04",
+      "phraseId": "es-ES-transport-04",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-transport-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Dónde hago transbordo?"
+    },
+    {
+      "id": "voice-es-ES-transport-05",
+      "phraseId": "es-ES-transport-05",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-transport-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Está libre este asiento?"
+    },
+    {
+      "id": "voice-es-ES-transport-06",
+      "phraseId": "es-ES-transport-06",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-transport-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Me bajo en la próxima."
+    },
+    {
+      "id": "voice-es-ES-shopping-01",
+      "phraseId": "es-ES-shopping-01",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-shopping-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Cuánto cuesta esto?"
+    },
+    {
+      "id": "voice-es-ES-shopping-02",
+      "phraseId": "es-ES-shopping-02",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-shopping-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Solo estoy mirando, gracias."
+    },
+    {
+      "id": "voice-es-ES-shopping-03",
+      "phraseId": "es-ES-shopping-03",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-shopping-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Tiene otra talla?"
+    },
+    {
+      "id": "voice-es-ES-shopping-04",
+      "phraseId": "es-ES-shopping-04",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-shopping-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Puedo probarlo?"
+    },
+    {
+      "id": "voice-es-ES-shopping-05",
+      "phraseId": "es-ES-shopping-05",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-shopping-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Aceptan tarjeta?"
+    },
+    {
+      "id": "voice-es-ES-shopping-06",
+      "phraseId": "es-ES-shopping-06",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-shopping-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Me lo llevo, gracias."
+    },
+    {
+      "id": "voice-es-ES-emergencies-01",
+      "phraseId": "es-ES-emergencies-01",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-emergencies-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Necesito ayuda, por favor."
+    },
+    {
+      "id": "voice-es-ES-emergencies-02",
+      "phraseId": "es-ES-emergencies-02",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-emergencies-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Llame a una ambulancia."
+    },
+    {
+      "id": "voice-es-ES-emergencies-03",
+      "phraseId": "es-ES-emergencies-03",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-emergencies-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "¿Dónde está la farmacia?"
+    },
+    {
+      "id": "voice-es-ES-emergencies-04",
+      "phraseId": "es-ES-emergencies-04",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-emergencies-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Me he perdido."
+    },
+    {
+      "id": "voice-es-ES-emergencies-05",
+      "phraseId": "es-ES-emergencies-05",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-emergencies-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "No me encuentro bien."
+    },
+    {
+      "id": "voice-es-ES-emergencies-06",
+      "phraseId": "es-ES-emergencies-06",
+      "locale": "es-ES",
+      "path": "/voices/voice-es-ES-emergencies-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Por favor, avise a la policía."
+    },
+    {
+      "id": "voice-fr-FR-greetings-01",
+      "phraseId": "fr-FR-greetings-01",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-greetings-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Bonjour, comment allez-vous ?"
+    },
+    {
+      "id": "voice-fr-FR-greetings-02",
+      "phraseId": "fr-FR-greetings-02",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-greetings-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je m’appelle…"
+    },
+    {
+      "id": "voice-fr-FR-greetings-03",
+      "phraseId": "fr-FR-greetings-03",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-greetings-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ravi de vous rencontrer."
+    },
+    {
+      "id": "voice-fr-FR-greetings-04",
+      "phraseId": "fr-FR-greetings-04",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-greetings-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Parlez-vous anglais ?"
+    },
+    {
+      "id": "voice-fr-FR-greetings-05",
+      "phraseId": "fr-FR-greetings-05",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-greetings-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je ne comprends pas encore."
+    },
+    {
+      "id": "voice-fr-FR-greetings-06",
+      "phraseId": "fr-FR-greetings-06",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-greetings-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "À tout à l’heure."
+    },
+    {
+      "id": "voice-fr-FR-cafe-01",
+      "phraseId": "fr-FR-cafe-01",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-cafe-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Un café au lait, s’il vous plaît."
+    },
+    {
+      "id": "voice-fr-FR-cafe-02",
+      "phraseId": "fr-FR-cafe-02",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-cafe-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je voudrais un café, s’il vous plaît."
+    },
+    {
+      "id": "voice-fr-FR-cafe-03",
+      "phraseId": "fr-FR-cafe-03",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-cafe-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Avez-vous du lait d’avoine ?"
+    },
+    {
+      "id": "voice-fr-FR-cafe-04",
+      "phraseId": "fr-FR-cafe-04",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-cafe-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "À emporter, s’il vous plaît."
+    },
+    {
+      "id": "voice-fr-FR-cafe-05",
+      "phraseId": "fr-FR-cafe-05",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-cafe-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "L’addition, s’il vous plaît."
+    },
+    {
+      "id": "voice-fr-FR-cafe-06",
+      "phraseId": "fr-FR-cafe-06",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-cafe-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "C’est très bon, merci."
+    },
+    {
+      "id": "voice-fr-FR-directions-01",
+      "phraseId": "fr-FR-directions-01",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-directions-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Où se trouve le centre-ville ?"
+    },
+    {
+      "id": "voice-fr-FR-directions-02",
+      "phraseId": "fr-FR-directions-02",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-directions-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je vais dans la bonne direction pour la gare ?"
+    },
+    {
+      "id": "voice-fr-FR-directions-03",
+      "phraseId": "fr-FR-directions-03",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-directions-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Allez tout droit, s’il vous plaît."
+    },
+    {
+      "id": "voice-fr-FR-directions-04",
+      "phraseId": "fr-FR-directions-04",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-directions-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "C’est près d’ici ?"
+    },
+    {
+      "id": "voice-fr-FR-directions-05",
+      "phraseId": "fr-FR-directions-05",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-directions-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Pouvez-vous me le montrer sur le plan ?"
+    },
+    {
+      "id": "voice-fr-FR-directions-06",
+      "phraseId": "fr-FR-directions-06",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-directions-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Merci de m’avoir indiqué le chemin."
+    },
+    {
+      "id": "voice-fr-FR-transport-01",
+      "phraseId": "fr-FR-transport-01",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-transport-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Un billet pour Lyon, s’il vous plaît."
+    },
+    {
+      "id": "voice-fr-FR-transport-02",
+      "phraseId": "fr-FR-transport-02",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-transport-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "À quelle heure part le train ?"
+    },
+    {
+      "id": "voice-fr-FR-transport-03",
+      "phraseId": "fr-FR-transport-03",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-transport-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ce bus va au musée ?"
+    },
+    {
+      "id": "voice-fr-FR-transport-04",
+      "phraseId": "fr-FR-transport-04",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-transport-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Où est-ce que je change ?"
+    },
+    {
+      "id": "voice-fr-FR-transport-05",
+      "phraseId": "fr-FR-transport-05",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-transport-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Cette place est libre ?"
+    },
+    {
+      "id": "voice-fr-FR-transport-06",
+      "phraseId": "fr-FR-transport-06",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-transport-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je descends au prochain arrêt."
+    },
+    {
+      "id": "voice-fr-FR-shopping-01",
+      "phraseId": "fr-FR-shopping-01",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-shopping-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Combien coûte cet article ?"
+    },
+    {
+      "id": "voice-fr-FR-shopping-02",
+      "phraseId": "fr-FR-shopping-02",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-shopping-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je regarde seulement, merci."
+    },
+    {
+      "id": "voice-fr-FR-shopping-03",
+      "phraseId": "fr-FR-shopping-03",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-shopping-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Vous avez une autre taille ?"
+    },
+    {
+      "id": "voice-fr-FR-shopping-04",
+      "phraseId": "fr-FR-shopping-04",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-shopping-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je peux l’essayer ?"
+    },
+    {
+      "id": "voice-fr-FR-shopping-05",
+      "phraseId": "fr-FR-shopping-05",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-shopping-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Vous acceptez la carte ?"
+    },
+    {
+      "id": "voice-fr-FR-shopping-06",
+      "phraseId": "fr-FR-shopping-06",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-shopping-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je le prends, merci."
+    },
+    {
+      "id": "voice-fr-FR-emergencies-01",
+      "phraseId": "fr-FR-emergencies-01",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-emergencies-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "J’ai besoin d’aide, s’il vous plaît."
+    },
+    {
+      "id": "voice-fr-FR-emergencies-02",
+      "phraseId": "fr-FR-emergencies-02",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-emergencies-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Appelez une ambulance, s’il vous plaît."
+    },
+    {
+      "id": "voice-fr-FR-emergencies-03",
+      "phraseId": "fr-FR-emergencies-03",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-emergencies-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Où est la pharmacie ?"
+    },
+    {
+      "id": "voice-fr-FR-emergencies-04",
+      "phraseId": "fr-FR-emergencies-04",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-emergencies-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je suis perdu."
+    },
+    {
+      "id": "voice-fr-FR-emergencies-05",
+      "phraseId": "fr-FR-emergencies-05",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-emergencies-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Je ne me sens pas bien."
+    },
+    {
+      "id": "voice-fr-FR-emergencies-06",
+      "phraseId": "fr-FR-emergencies-06",
+      "locale": "fr-FR",
+      "path": "/voices/voice-fr-FR-emergencies-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Prévenez la police, s’il vous plaît."
+    },
+    {
+      "id": "voice-de-DE-greetings-01",
+      "phraseId": "de-DE-greetings-01",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-greetings-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Hallo, wie geht es Ihnen?"
+    },
+    {
+      "id": "voice-de-DE-greetings-02",
+      "phraseId": "de-DE-greetings-02",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-greetings-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ich heiße…"
+    },
+    {
+      "id": "voice-de-DE-greetings-03",
+      "phraseId": "de-DE-greetings-03",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-greetings-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Freut mich, Sie kennenzulernen."
+    },
+    {
+      "id": "voice-de-DE-greetings-04",
+      "phraseId": "de-DE-greetings-04",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-greetings-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Sprechen Sie Englisch?"
+    },
+    {
+      "id": "voice-de-DE-greetings-05",
+      "phraseId": "de-DE-greetings-05",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-greetings-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ich verstehe noch nicht."
+    },
+    {
+      "id": "voice-de-DE-greetings-06",
+      "phraseId": "de-DE-greetings-06",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-greetings-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Bis später."
+    },
+    {
+      "id": "voice-de-DE-cafe-01",
+      "phraseId": "de-DE-cafe-01",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-cafe-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Einen Milchkaffee, bitte."
+    },
+    {
+      "id": "voice-de-DE-cafe-02",
+      "phraseId": "de-DE-cafe-02",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-cafe-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ich hätte gern einen Kaffee, bitte."
+    },
+    {
+      "id": "voice-de-DE-cafe-03",
+      "phraseId": "de-DE-cafe-03",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-cafe-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Haben Sie Hafermilch?"
+    },
+    {
+      "id": "voice-de-DE-cafe-04",
+      "phraseId": "de-DE-cafe-04",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-cafe-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Zum Mitnehmen, bitte."
+    },
+    {
+      "id": "voice-de-DE-cafe-05",
+      "phraseId": "de-DE-cafe-05",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-cafe-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Die Rechnung, bitte."
+    },
+    {
+      "id": "voice-de-DE-cafe-06",
+      "phraseId": "de-DE-cafe-06",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-cafe-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Das schmeckt sehr gut, danke."
+    },
+    {
+      "id": "voice-de-DE-directions-01",
+      "phraseId": "de-DE-directions-01",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-directions-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Wo ist die Innenstadt?"
+    },
+    {
+      "id": "voice-de-DE-directions-02",
+      "phraseId": "de-DE-directions-02",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-directions-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Bin ich auf dem richtigen Weg zum Bahnhof?"
+    },
+    {
+      "id": "voice-de-DE-directions-03",
+      "phraseId": "de-DE-directions-03",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-directions-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Gehen Sie bitte geradeaus."
+    },
+    {
+      "id": "voice-de-DE-directions-04",
+      "phraseId": "de-DE-directions-04",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-directions-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ist es hier in der Nähe?"
+    },
+    {
+      "id": "voice-de-DE-directions-05",
+      "phraseId": "de-DE-directions-05",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-directions-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Können Sie es auf dem Plan zeigen?"
+    },
+    {
+      "id": "voice-de-DE-directions-06",
+      "phraseId": "de-DE-directions-06",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-directions-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Danke für den Wegweiser."
+    },
+    {
+      "id": "voice-de-DE-transport-01",
+      "phraseId": "de-DE-transport-01",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-transport-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Eine Fahrkarte nach Dresden, bitte."
+    },
+    {
+      "id": "voice-de-DE-transport-02",
+      "phraseId": "de-DE-transport-02",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-transport-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Wann fährt der Zug ab?"
+    },
+    {
+      "id": "voice-de-DE-transport-03",
+      "phraseId": "de-DE-transport-03",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-transport-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Fährt dieser Bus zum Museum?"
+    },
+    {
+      "id": "voice-de-DE-transport-04",
+      "phraseId": "de-DE-transport-04",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-transport-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Wo muss ich umsteigen?"
+    },
+    {
+      "id": "voice-de-DE-transport-05",
+      "phraseId": "de-DE-transport-05",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-transport-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ist dieser Platz frei?"
+    },
+    {
+      "id": "voice-de-DE-transport-06",
+      "phraseId": "de-DE-transport-06",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-transport-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ich steige an der nächsten Haltestelle aus."
+    },
+    {
+      "id": "voice-de-DE-shopping-01",
+      "phraseId": "de-DE-shopping-01",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-shopping-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Was kostet das?"
+    },
+    {
+      "id": "voice-de-DE-shopping-02",
+      "phraseId": "de-DE-shopping-02",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-shopping-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ich sehe mich nur um, danke."
+    },
+    {
+      "id": "voice-de-DE-shopping-03",
+      "phraseId": "de-DE-shopping-03",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-shopping-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Haben Sie das in einer anderen Größe?"
+    },
+    {
+      "id": "voice-de-DE-shopping-04",
+      "phraseId": "de-DE-shopping-04",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-shopping-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Kann ich es anprobieren?"
+    },
+    {
+      "id": "voice-de-DE-shopping-05",
+      "phraseId": "de-DE-shopping-05",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-shopping-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Nehmen Sie Karten?"
+    },
+    {
+      "id": "voice-de-DE-shopping-06",
+      "phraseId": "de-DE-shopping-06",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-shopping-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Das nehme ich, danke."
+    },
+    {
+      "id": "voice-de-DE-emergencies-01",
+      "phraseId": "de-DE-emergencies-01",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-emergencies-01.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ich brauche bitte Hilfe."
+    },
+    {
+      "id": "voice-de-DE-emergencies-02",
+      "phraseId": "de-DE-emergencies-02",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-emergencies-02.txt",
+      "kind": "original-offline-reading",
+      "reading": "Rufen Sie bitte einen Krankenwagen."
+    },
+    {
+      "id": "voice-de-DE-emergencies-03",
+      "phraseId": "de-DE-emergencies-03",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-emergencies-03.txt",
+      "kind": "original-offline-reading",
+      "reading": "Wo ist die Apotheke?"
+    },
+    {
+      "id": "voice-de-DE-emergencies-04",
+      "phraseId": "de-DE-emergencies-04",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-emergencies-04.txt",
+      "kind": "original-offline-reading",
+      "reading": "Ich habe mich verlaufen."
+    },
+    {
+      "id": "voice-de-DE-emergencies-05",
+      "phraseId": "de-DE-emergencies-05",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-emergencies-05.txt",
+      "kind": "original-offline-reading",
+      "reading": "Mir geht es nicht gut."
+    },
+    {
+      "id": "voice-de-DE-emergencies-06",
+      "phraseId": "de-DE-emergencies-06",
+      "locale": "de-DE",
+      "path": "/voices/voice-de-DE-emergencies-06.txt",
+      "kind": "original-offline-reading",
+      "reading": "Rufen Sie bitte die Polizei."
+    }
+  ]
+}
