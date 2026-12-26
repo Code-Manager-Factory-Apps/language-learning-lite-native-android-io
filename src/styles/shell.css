@@ -1,0 +1,68 @@
+@import "./tokens.css";
+
+.ll-shell {
+  min-height: 100dvh;
+  max-width: 90rem;
+  margin-inline: auto;
+  padding: max(1rem, env(safe-area-inset-top)) var(--page-gutter) max(1rem, env(safe-area-inset-bottom));
+}
+.ll-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.5rem; }
+.ll-brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--ink); font-size: 1.05rem; font-weight: 760; letter-spacing: -.025em; text-decoration: none; }
+.ll-brand-mark { display: grid; width: 2.35rem; aspect-ratio: 1; place-items: center; border-radius: .8rem; color: white; background: var(--brand); font-size: 1.05rem; }
+.ll-device-note { max-width: 16rem; color: var(--ink-soft); font-size: .85rem; text-align: right; }
+.ll-layout { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 2.75rem); margin-top: 1.4rem; }
+.ll-nav { display: grid; align-content: start; gap: .35rem; }
+.ll-nav-label { margin: 0 0 .45rem .8rem; color: var(--ink-soft); font-size: .73rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+.ll-nav-link { display: flex; align-items: center; min-height: var(--tap-size); padding: .65rem .8rem; border: 0; border-radius: .9rem; color: var(--ink-soft); background: transparent; text-align: left; cursor: pointer; }
+.ll-nav-link:hover { color: var(--ink); background: #e9eee9; }
+.ll-nav-link[aria-current="page"] { color: var(--brand-strong); background: var(--brand-soft); font-weight: 720; }
+.ll-main { min-width: 0; }
+.ll-card { min-width: 0; padding: clamp(1.2rem, 3.5vw, 2.5rem); border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--paper); }
+.ll-page-heading { max-width: 19ch; margin: .2rem 0 .75rem; font-size: clamp(1.85rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -.045em; }
+.ll-lede { max-width: 58ch; margin: 0; color: var(--ink-soft); font-size: 1.04rem; }
+.ll-kicker { margin: 0 0 .5rem; color: var(--brand-strong); font-size: .76rem; font-weight: 780; letter-spacing: .09em; text-transform: uppercase; }
+.ll-home-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, .78fr); gap: clamp(1.5rem, 4vw, 3rem); margin-top: 2rem; }
+.ll-section-title { margin: 0 0 .9rem; font-size: 1.15rem; line-height: 1.25; }
+.ll-field { display: grid; gap: .4rem; min-width: 0; margin-bottom: 1rem; }
+.ll-field label { font-size: .9rem; font-weight: 700; }
+.ll-select, .ll-request-input { width: 100%; min-height: 3.15rem; padding: .7rem .85rem; border: 1px solid #aebdb6; border-radius: .8rem; color: var(--ink); background: var(--paper); }
+.ll-select:focus-visible, .ll-request-input:focus-visible { border-color: var(--brand); }
+.ll-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-top: .8rem; }
+.ll-button { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: var(--tap-size); padding: .68rem 1rem; border: 1px solid transparent; border-radius: .85rem; color: white; background: var(--brand); font-weight: 730; text-align: center; cursor: pointer; }
+.ll-button:hover { background: var(--brand-strong); }
+.ll-button-secondary { border-color: var(--line); color: var(--ink); background: #f8faf8; }
+.ll-button-secondary:hover { background: #edf2ee; }
+.ll-button-quiet { color: var(--brand-strong); background: transparent; }
+.ll-button-quiet:hover { background: var(--brand-soft); }
+.ll-button:disabled { opacity: .58; cursor: not-allowed; }
+.ll-helper { margin: .65rem 0 0; color: var(--ink-soft); font-size: .88rem; }
+.ll-divider { height: 1px; margin: 1.5rem 0; border: 0; background: var(--line); }
+.ll-notice { margin-top: 1rem; padding: .8rem .9rem; border-left: .25rem solid var(--accent); border-radius: .25rem .75rem .75rem .25rem; color: var(--ink); background: #fff5e8; }
+.ll-notice:empty { display: none; }
+.ll-shortcuts { display: grid; align-content: start; gap: .65rem; }
+.ll-shortcut { display: flex; align-items: center; justify-content: space-between; gap: .8rem; min-height: 4.2rem; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: 1rem; color: var(--ink); background: var(--paper); text-align: left; cursor: pointer; }
+.ll-shortcut:hover { border-color: #9cb9ac; background: #f8fbf8; }
+.ll-shortcut-copy { display: grid; gap: .12rem; }
+.ll-shortcut-copy strong { font-size: .97rem; }
+.ll-shortcut-copy span { color: var(--ink-soft); font-size: .85rem; }
+.ll-shortcut-arrow { color: var(--brand); font-size: 1.2rem; }
+.ll-footer { margin: 1rem .25rem 0; color: var(--ink-soft); font-size: .85rem; }
+.ll-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+@media (max-width: 760px) {
+  .ll-shell { padding-inline: max(.8rem, env(safe-area-inset-left)) max(.8rem, env(safe-area-inset-right)); padding-bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
+  .ll-layout { display: block; margin-top: .8rem; }
+  .ll-nav { position: fixed; z-index: 5; right: 0; bottom: 0; left: 0; display: flex; justify-content: space-around; gap: .15rem; padding: .45rem max(.4rem, env(safe-area-inset-left)) max(.45rem, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 96%, transparent); }
+  .ll-nav-label { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+  .ll-nav-link { flex: 1 1 0; justify-content: center; min-width: 0; min-height: 3.15rem; padding: .55rem .35rem; font-size: .82rem; text-align: center; }
+  .ll-home-grid { grid-template-columns: 1fr; gap: 1.65rem; margin-top: 1.5rem; }
+  .ll-card { border-radius: 1.15rem; }
+  .ll-shortcuts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+}
+@media (max-width: 390px) {
+  .ll-device-note { max-width: 9rem; font-size: .75rem; }
+  .ll-nav-link { font-size: .75rem; }
+  .ll-actions > .ll-button { flex: 1 1 auto; }
+}
+@media (min-width: 761px) and (max-width: 980px) { .ll-layout { grid-template-columns: 10.5rem minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
